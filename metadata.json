@@ -1,0 +1,6 @@
+{
+  "name": "Contractor Services Website",
+  "description": "Premium, high-converting Contractor Services website with interactive before & after sliders, project showcases, lead generation, and professional branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
